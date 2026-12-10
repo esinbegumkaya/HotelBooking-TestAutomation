@@ -49,6 +49,7 @@
 | --- | --- | --- | --- |
 | D-01 | Baseline run of UI-05 | The refresh test counted hotel names immediately after reload, before the list was fetched again, so it failed intermittently. | Test now waits for the list before asserting. |
 | D-02 | UI-23 (axe-core) | Star ratings used `aria-label` on a `span` without a role (`aria-prohibited-attr`, serious, 10 nodes on the results page), so screen readers ignored the label. | Added `role="img"`; audit now reports no violations. |
+| D-04 | First run on Windows 11 (PowerShell 5.1) | Three contract tests and UI-06 failed with `other side closed` / `ECONNREFUSED`. `json-server --watch` watches its own data folder and, when it reads `db.json` mid-write, destroys and restarts the server; Windows file events made this race frequent. | API now starts without `--watch`; reset the data with the server stopped. Full suite re-run: all green. |
 | D-03 | UI-11 during setup | The API-outage test blocks `API_URL`; if `API_URL` and the UI's `VITE_API_URL` name the same server differently (`localhost` vs `127.0.0.1`), requests are not blocked and the test fails. | Documented in the README; CI sets both to the same value. |
 
 After the run the Postman edge-case folder had left 5 bookings in `api/db.json`, as designed; Selenium and contract tests left none. `npm run db:reset` restores the seed.

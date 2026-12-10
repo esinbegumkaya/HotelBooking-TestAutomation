@@ -59,6 +59,8 @@ npm run db:seed    # regenerate api/seed.json and api/db.json from the source li
 npm run db:reset   # copy the pristine seed over api/db.json (after tests or manual bookings)
 ```
 
+The API runs without `--watch`, so it holds the data in memory: stop `npm run dev`, run `db:reset`, then start it again. (With `--watch`, json-server restarts itself when its own writes are detected, which on Windows dropped requests in the middle of test runs.)
+
 ## Architecture
 
 ```mermaid
