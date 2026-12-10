@@ -1,79 +1,2620 @@
 {
+  "cities": [
+    {
+      "id": "istanbul",
+      "name": "İstanbul",
+      "region": "Marmara",
+      "image": "/img/city-istanbul-mosque.webp",
+      "tagline": "Palaces, passages and the Bosphorus",
+      "slug": "istanbul",
+      "hotelCount": 10
+    },
+    {
+      "id": "kapadokya",
+      "name": "Kapadokya",
+      "region": "Central Anatolia",
+      "image": "/img/city-cappadocia.webp",
+      "tagline": "Cave rooms and sunrise balloons",
+      "slug": "kapadokya",
+      "hotelCount": 5
+    },
+    {
+      "id": "antalya",
+      "name": "Antalya",
+      "region": "Mediterranean",
+      "image": "/img/city-antalya.webp",
+      "tagline": "Old harbour, long beaches",
+      "slug": "antalya",
+      "hotelCount": 6
+    },
+    {
+      "id": "bodrum",
+      "name": "Bodrum",
+      "region": "Aegean",
+      "image": "/img/city-bodrum.webp",
+      "tagline": "White houses and quiet bays",
+      "slug": "bodrum",
+      "hotelCount": 4
+    },
+    {
+      "id": "izmir",
+      "name": "İzmir",
+      "region": "Aegean",
+      "image": "/img/city-izmir.webp",
+      "tagline": "Kordon walks and Aegean evenings",
+      "slug": "izmir",
+      "hotelCount": 5
+    },
+    {
+      "id": "ankara",
+      "name": "Ankara",
+      "region": "Central Anatolia",
+      "image": "/img/city-ankara.webp",
+      "tagline": "The capital, close to everything",
+      "slug": "ankara",
+      "hotelCount": 5
+    }
+  ],
   "hotels": [
     {
       "id": 1,
-      "name": "Grand Plaza",
-      "city": "İstanbul"
+      "slug": "ciragan-palace-kempinski",
+      "name": "Çırağan Palace Kempinski",
+      "city": "İstanbul",
+      "cityId": "istanbul",
+      "district": "Beşiktaş",
+      "neighbourhood": "Çırağan",
+      "type": "palace",
+      "typeLabel": "Palace hotel",
+      "stars": 5,
+      "setting": "Bosphorus waterfront",
+      "description": "Palace hotel in Çırağan, Beşiktaş. Bosphorus waterfront.",
+      "rating": 9.3,
+      "reviewCount": 2132,
+      "priceFrom": 43750,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "airport-shuttle",
+        "bar",
+        "family",
+        "gym",
+        "pet-friendly",
+        "pool",
+        "restaurant",
+        "room-service",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-05.webp",
+      "gallery": [
+        "/img/ext-05.webp",
+        "/img/room-05.webp",
+        "/img/room-13.webp",
+        "/img/room-10.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "1-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 31,
+          "capacity": 2,
+          "pricePerNight": 43750,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "1-2",
+          "name": "Deluxe Bosphorus View Room",
+          "bed": "King bed",
+          "sizeSqm": 40,
+          "capacity": 2,
+          "pricePerNight": 63450,
+          "refundable": false,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "1-3",
+          "name": "Bosphorus View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 66,
+          "capacity": 3,
+          "pricePerNight": 90800,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
     },
     {
       "id": 2,
-      "name": "Sea View Resort",
-      "city": "İstanbul"
+      "slug": "pera-palace-hotel",
+      "name": "Pera Palace Hotel",
+      "city": "İstanbul",
+      "cityId": "istanbul",
+      "district": "Beyoğlu",
+      "neighbourhood": "Tepebaşı",
+      "type": "historic",
+      "typeLabel": "Historic hotel",
+      "stars": 4,
+      "setting": "Historic Pera quarter",
+      "description": "Historic hotel in Tepebaşı, Beyoğlu. Historic Pera quarter.",
+      "rating": 9.2,
+      "reviewCount": 2678,
+      "priceFrom": 25500,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "airport-shuttle",
+        "bar",
+        "breakfast",
+        "family",
+        "restaurant",
+        "room-service",
+        "wifi"
+      ],
+      "image": "/img/lobby-02.webp",
+      "gallery": [
+        "/img/lobby-02.webp",
+        "/img/room-05.webp",
+        "/img/room-10.webp",
+        "/img/room-07.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "2-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 27,
+          "capacity": 2,
+          "pricePerNight": 25500,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "2-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 34,
+          "capacity": 2,
+          "pricePerNight": 34700,
+          "refundable": false,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "2-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 52,
+          "capacity": 3,
+          "pricePerNight": 55250,
+          "refundable": false,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
     },
     {
       "id": 3,
-      "name": "Mountain Inn",
-      "city": "İstanbul"
+      "slug": "four-seasons-hotel-istanbul-at-sultanahmet",
+      "name": "Four Seasons Hotel Istanbul at Sultanahmet",
+      "city": "İstanbul",
+      "cityId": "istanbul",
+      "district": "Fatih",
+      "neighbourhood": "Sultanahmet",
+      "type": "historic",
+      "typeLabel": "Historic hotel",
+      "stars": 5,
+      "setting": "Old City, steps from Hagia Sophia",
+      "description": "Historic hotel in Sultanahmet, Fatih. Old City, steps from Hagia Sophia.",
+      "rating": 8.8,
+      "reviewCount": 952,
+      "priceFrom": 35100,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "breakfast",
+        "restaurant",
+        "room-service",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/lobby-01.webp",
+      "gallery": [
+        "/img/lobby-01.webp",
+        "/img/room-12.webp",
+        "/img/room-06.webp",
+        "/img/room-03.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "3-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 31,
+          "capacity": 2,
+          "pricePerNight": 35100,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "3-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 36,
+          "capacity": 2,
+          "pricePerNight": 44450,
+          "refundable": false,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "3-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 65,
+          "capacity": 3,
+          "pricePerNight": 77400,
+          "refundable": false,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
     },
     {
       "id": 4,
-      "name": "Hagia Sophia Grand Hotel",
-      "city": "İstanbul"
+      "slug": "four-seasons-hotel-istanbul-at-the-bosphorus",
+      "name": "Four Seasons Hotel Istanbul at the Bosphorus",
+      "city": "İstanbul",
+      "cityId": "istanbul",
+      "district": "Beşiktaş",
+      "neighbourhood": "Yıldız",
+      "type": "palace",
+      "typeLabel": "Palace hotel",
+      "stars": 5,
+      "setting": "Bosphorus waterfront",
+      "description": "Palace hotel in Yıldız, Beşiktaş. Bosphorus waterfront.",
+      "rating": 9.6,
+      "reviewCount": 1038,
+      "priceFrom": 48450,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "airport-shuttle",
+        "bar",
+        "gym",
+        "pool",
+        "restaurant",
+        "room-service",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-11.webp",
+      "gallery": [
+        "/img/ext-11.webp",
+        "/img/room-03.webp",
+        "/img/room-05.webp",
+        "/img/room-09.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "4-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 31,
+          "capacity": 2,
+          "pricePerNight": 48450,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "4-2",
+          "name": "Deluxe Bosphorus View Room",
+          "bed": "King bed",
+          "sizeSqm": 35,
+          "capacity": 2,
+          "pricePerNight": 76450,
+          "refundable": false,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "4-3",
+          "name": "Bosphorus View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 58,
+          "capacity": 3,
+          "pricePerNight": 106850,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
     },
     {
       "id": 5,
-      "name": "Bosphorus Palace",
-      "city": "İstanbul"
+      "slug": "raffles-istanbul",
+      "name": "Raffles Istanbul",
+      "city": "İstanbul",
+      "cityId": "istanbul",
+      "district": "Beşiktaş",
+      "neighbourhood": "Zorlu Center",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 5,
+      "setting": "Zincirlikuyu business district",
+      "description": "City hotel in Zorlu Center, Beşiktaş. Zincirlikuyu business district.",
+      "rating": 9.3,
+      "reviewCount": 2465,
+      "priceFrom": 35550,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "family",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "restaurant",
+        "wifi"
+      ],
+      "image": "/img/ext-12.webp",
+      "gallery": [
+        "/img/ext-12.webp",
+        "/img/room-02.webp",
+        "/img/room-13.webp",
+        "/img/room-03.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "5-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 29,
+          "capacity": 2,
+          "pricePerNight": 35550,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "5-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 34,
+          "capacity": 2,
+          "pricePerNight": 44050,
+          "refundable": false,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "5-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 52,
+          "capacity": 3,
+          "pricePerNight": 76500,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
     },
     {
       "id": 6,
-      "name": "Ankara Grand Hotel",
-      "city": "Ankara"
+      "slug": "shangri-la-bosphorus-istanbul",
+      "name": "Shangri-La Bosphorus, Istanbul",
+      "city": "İstanbul",
+      "cityId": "istanbul",
+      "district": "Beşiktaş",
+      "neighbourhood": "Sinanpaşa",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 5,
+      "setting": "Bosphorus waterfront",
+      "description": "City hotel in Sinanpaşa, Beşiktaş. Bosphorus waterfront.",
+      "rating": 8.8,
+      "reviewCount": 987,
+      "priceFrom": 32650,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-09.webp",
+      "gallery": [
+        "/img/ext-09.webp",
+        "/img/room-01.webp",
+        "/img/room-09.webp",
+        "/img/room-06.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "6-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 27,
+          "capacity": 2,
+          "pricePerNight": 32650,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "6-2",
+          "name": "Deluxe Bosphorus View Room",
+          "bed": "King bed",
+          "sizeSqm": 34,
+          "capacity": 2,
+          "pricePerNight": 46250,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "6-3",
+          "name": "Bosphorus View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 67,
+          "capacity": 3,
+          "pricePerNight": 71250,
+          "refundable": false,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
     },
     {
       "id": 7,
-      "name": "Atatürk Plaza",
-      "city": "Ankara"
+      "slug": "swissotel-the-bosphorus-istanbul",
+      "name": "Swissôtel The Bosphorus Istanbul",
+      "city": "İstanbul",
+      "cityId": "istanbul",
+      "district": "Beşiktaş",
+      "neighbourhood": "Maçka",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 4,
+      "setting": "Hillside above the Bosphorus",
+      "description": "City hotel in Maçka, Beşiktaş. Hillside above the Bosphorus.",
+      "rating": 8.5,
+      "reviewCount": 686,
+      "priceFrom": 24050,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "breakfast",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "restaurant",
+        "wifi"
+      ],
+      "image": "/img/ext-02.webp",
+      "gallery": [
+        "/img/ext-02.webp",
+        "/img/room-06.webp",
+        "/img/room-09.webp",
+        "/img/room-02.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "7-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 27,
+          "capacity": 2,
+          "pricePerNight": 24050,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "7-2",
+          "name": "Deluxe Bosphorus View Room",
+          "bed": "King bed",
+          "sizeSqm": 39,
+          "capacity": 2,
+          "pricePerNight": 33750,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "7-3",
+          "name": "Bosphorus View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 50,
+          "capacity": 3,
+          "pricePerNight": 50800,
+          "refundable": true,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
     },
     {
       "id": 8,
-      "name": "Capital City Resort",
-      "city": "Ankara"
+      "slug": "the-peninsula-istanbul",
+      "name": "The Peninsula Istanbul",
+      "city": "İstanbul",
+      "cityId": "istanbul",
+      "district": "Beyoğlu",
+      "neighbourhood": "Karaköy",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 5,
+      "setting": "Karaköy waterfront",
+      "description": "City hotel in Karaköy, Beyoğlu. Karaköy waterfront.",
+      "rating": 9.4,
+      "reviewCount": 2617,
+      "priceFrom": 40400,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-13.webp",
+      "gallery": [
+        "/img/ext-13.webp",
+        "/img/room-02.webp",
+        "/img/room-10.webp",
+        "/img/room-11.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "8-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 31,
+          "capacity": 2,
+          "pricePerNight": 40400,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "8-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 34,
+          "capacity": 2,
+          "pricePerNight": 59600,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "8-3",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 64,
+          "capacity": 3,
+          "pricePerNight": 85950,
+          "refundable": true,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
     },
     {
       "id": 9,
-      "name": "Ankara Metropolitan",
-      "city": "Ankara"
+      "slug": "mandarin-oriental-bosphorus-istanbul",
+      "name": "Mandarin Oriental Bosphorus, Istanbul",
+      "city": "İstanbul",
+      "cityId": "istanbul",
+      "district": "Beşiktaş",
+      "neighbourhood": "Kuruçeşme",
+      "type": "palace",
+      "typeLabel": "Palace hotel",
+      "stars": 5,
+      "setting": "Bosphorus waterfront",
+      "description": "Palace hotel in Kuruçeşme, Beşiktaş. Bosphorus waterfront.",
+      "rating": 9.5,
+      "reviewCount": 2960,
+      "priceFrom": 48550,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "airport-shuttle",
+        "bar",
+        "gym",
+        "parking",
+        "pool",
+        "restaurant",
+        "room-service",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-14.webp",
+      "gallery": [
+        "/img/ext-14.webp",
+        "/img/room-03.webp",
+        "/img/room-04.webp",
+        "/img/room-10.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "9-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 29,
+          "capacity": 2,
+          "pricePerNight": 48550,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "9-2",
+          "name": "Deluxe Bosphorus View Room",
+          "bed": "King bed",
+          "sizeSqm": 39,
+          "capacity": 2,
+          "pricePerNight": 68300,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "9-3",
+          "name": "Bosphorus View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 54,
+          "capacity": 3,
+          "pricePerNight": 103900,
+          "refundable": false,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
     },
     {
       "id": 10,
-      "name": "Kızılay Business Hotel",
-      "city": "Ankara"
+      "slug": "sumahan-on-the-water",
+      "name": "Sumahan on the Water",
+      "city": "İstanbul",
+      "cityId": "istanbul",
+      "district": "Üsküdar",
+      "neighbourhood": "Çengelköy",
+      "type": "boutique",
+      "typeLabel": "Boutique hotel",
+      "stars": 4,
+      "setting": "Asian shore of the Bosphorus",
+      "description": "Boutique hotel in Çengelköy, Üsküdar. Asian shore of the Bosphorus.",
+      "rating": 8.7,
+      "reviewCount": 1152,
+      "priceFrom": 12550,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "breakfast",
+        "pool",
+        "wifi"
+      ],
+      "image": "/img/ext-01.webp",
+      "gallery": [
+        "/img/ext-01.webp",
+        "/img/room-11.webp",
+        "/img/room-12.webp",
+        "/img/room-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "10-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 29,
+          "capacity": 2,
+          "pricePerNight": 12550,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "10-2",
+          "name": "Deluxe Bosphorus View Room",
+          "bed": "King bed",
+          "sizeSqm": 37,
+          "capacity": 2,
+          "pricePerNight": 17950,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "10-3",
+          "name": "Bosphorus View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 68,
+          "capacity": 3,
+          "pricePerNight": 25450,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
     },
     {
       "id": 11,
-      "name": "Aegean Coast Resort",
-      "city": "İzmir"
+      "slug": "museum-hotel",
+      "name": "Museum Hotel",
+      "city": "Kapadokya",
+      "cityId": "kapadokya",
+      "district": "Nevşehir",
+      "neighbourhood": "Uçhisar",
+      "type": "cave",
+      "typeLabel": "Cave hotel",
+      "stars": 5,
+      "setting": "Uçhisar hillside caves",
+      "description": "Cave hotel in Uçhisar, Nevşehir. Uçhisar hillside caves.",
+      "rating": 9.5,
+      "reviewCount": 1530,
+      "priceFrom": 37150,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "breakfast",
+        "parking",
+        "terrace",
+        "wifi"
+      ],
+      "image": "/img/ext-14.webp",
+      "gallery": [
+        "/img/ext-14.webp",
+        "/img/room-12.webp",
+        "/img/room-09.webp",
+        "/img/room-03.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "11-1",
+          "name": "Cave Room",
+          "bed": "Queen bed",
+          "sizeSqm": 25,
+          "capacity": 2,
+          "pricePerNight": 37150,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "11-2",
+          "name": "Deluxe Cave Room",
+          "bed": "King bed",
+          "sizeSqm": 32,
+          "capacity": 2,
+          "pricePerNight": 48500,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "11-3",
+          "name": "Terrace Cave Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 50,
+          "capacity": 3,
+          "pricePerNight": 75100,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
     },
     {
       "id": 12,
-      "name": "Konak Luxury Hotel",
-      "city": "İzmir"
+      "slug": "argos-in-cappadocia",
+      "name": "Argos in Cappadocia",
+      "city": "Kapadokya",
+      "cityId": "kapadokya",
+      "district": "Nevşehir",
+      "neighbourhood": "Uçhisar",
+      "type": "cave",
+      "typeLabel": "Cave hotel",
+      "stars": 5,
+      "setting": "Restored Uçhisar mansions",
+      "description": "Cave hotel in Uçhisar, Nevşehir. Restored Uçhisar mansions.",
+      "rating": 8.6,
+      "reviewCount": 2750,
+      "priceFrom": 23500,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "breakfast",
+        "parking",
+        "pet-friendly",
+        "terrace",
+        "wifi"
+      ],
+      "image": "/img/ext-13.webp",
+      "gallery": [
+        "/img/ext-13.webp",
+        "/img/room-06.webp",
+        "/img/room-08.webp",
+        "/img/room-02.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "12-1",
+          "name": "Cave Room",
+          "bed": "Queen bed",
+          "sizeSqm": 26,
+          "capacity": 2,
+          "pricePerNight": 23500,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "12-2",
+          "name": "Deluxe Cave Room",
+          "bed": "King bed",
+          "sizeSqm": 36,
+          "capacity": 2,
+          "pricePerNight": 31100,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "12-3",
+          "name": "Terrace Cave Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 46,
+          "capacity": 3,
+          "pricePerNight": 45050,
+          "refundable": false,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
     },
     {
       "id": 13,
-      "name": "Alsancak Grand",
-      "city": "İzmir"
+      "slug": "sultan-cave-suites",
+      "name": "Sultan Cave Suites",
+      "city": "Kapadokya",
+      "cityId": "kapadokya",
+      "district": "Nevşehir",
+      "neighbourhood": "Göreme",
+      "type": "cave",
+      "typeLabel": "Cave hotel",
+      "stars": 4,
+      "setting": "Göreme terraces",
+      "description": "Cave hotel in Göreme, Nevşehir. Göreme terraces.",
+      "rating": 9.2,
+      "reviewCount": 733,
+      "priceFrom": 12650,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "accessible",
+        "breakfast",
+        "parking",
+        "terrace",
+        "wifi"
+      ],
+      "image": "/img/city-cappadocia.webp",
+      "gallery": [
+        "/img/city-cappadocia.webp",
+        "/img/room-05.webp",
+        "/img/room-11.webp",
+        "/img/room-06.webp"
+      ],
+      "rooms": [
+        {
+          "id": "13-1",
+          "name": "Cave Room",
+          "bed": "Queen bed",
+          "sizeSqm": 24,
+          "capacity": 2,
+          "pricePerNight": 12650,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "13-2",
+          "name": "Deluxe Cave Room",
+          "bed": "King bed",
+          "sizeSqm": 33,
+          "capacity": 2,
+          "pricePerNight": 16950,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "13-3",
+          "name": "Terrace Cave Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 51,
+          "capacity": 3,
+          "pricePerNight": 24150,
+          "refundable": false,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
     },
     {
       "id": 14,
-      "name": "İzmir Marina Hotel",
-      "city": "İzmir"
+      "slug": "kelebek-special-cave-hotel",
+      "name": "Kelebek Special Cave Hotel",
+      "city": "Kapadokya",
+      "cityId": "kapadokya",
+      "district": "Nevşehir",
+      "neighbourhood": "Göreme",
+      "type": "cave",
+      "typeLabel": "Cave hotel",
+      "stars": 3,
+      "setting": "Göreme fairy chimneys",
+      "description": "Cave hotel in Göreme, Nevşehir. Göreme fairy chimneys.",
+      "rating": 8.5,
+      "reviewCount": 1604,
+      "priceFrom": 4550,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "breakfast",
+        "parking",
+        "terrace",
+        "wifi"
+      ],
+      "image": "/img/ext-05.webp",
+      "gallery": [
+        "/img/ext-05.webp",
+        "/img/room-11.webp",
+        "/img/room-03.webp",
+        "/img/room-06.webp"
+      ],
+      "rooms": [
+        {
+          "id": "14-1",
+          "name": "Cave Room",
+          "bed": "Queen bed",
+          "sizeSqm": 23,
+          "capacity": 2,
+          "pricePerNight": 4550,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "14-2",
+          "name": "Deluxe Cave Room",
+          "bed": "King bed",
+          "sizeSqm": 31,
+          "capacity": 2,
+          "pricePerNight": 5850,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "14-3",
+          "name": "Terrace Cave Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 52,
+          "capacity": 3,
+          "pricePerNight": 8100,
+          "refundable": false,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
     },
     {
       "id": 15,
-      "name": "Efes Palace",
-      "city": "İzmir"
+      "slug": "kayakapi-premium-caves",
+      "name": "Kayakapı Premium Caves",
+      "city": "Kapadokya",
+      "cityId": "kapadokya",
+      "district": "Nevşehir",
+      "neighbourhood": "Ürgüp",
+      "type": "cave",
+      "typeLabel": "Cave hotel",
+      "stars": 5,
+      "setting": "Ürgüp old quarter",
+      "description": "Cave hotel in Ürgüp, Nevşehir. Ürgüp old quarter.",
+      "rating": 9.3,
+      "reviewCount": 2883,
+      "priceFrom": 14300,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "breakfast",
+        "parking",
+        "spa",
+        "terrace",
+        "wifi"
+      ],
+      "image": "/img/ext-11.webp",
+      "gallery": [
+        "/img/ext-11.webp",
+        "/img/room-13.webp",
+        "/img/room-03.webp",
+        "/img/room-07.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "15-1",
+          "name": "Cave Room",
+          "bed": "Queen bed",
+          "sizeSqm": 28,
+          "capacity": 2,
+          "pricePerNight": 14300,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "15-2",
+          "name": "Deluxe Cave Room",
+          "bed": "King bed",
+          "sizeSqm": 33,
+          "capacity": 2,
+          "pricePerNight": 18250,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "15-3",
+          "name": "Terrace Cave Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 52,
+          "capacity": 3,
+          "pricePerNight": 25550,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 16,
+      "slug": "akra-hotel",
+      "name": "Akra Hotel",
+      "city": "Antalya",
+      "cityId": "antalya",
+      "district": "Muratpaşa",
+      "neighbourhood": "Lara Road",
+      "type": "resort",
+      "typeLabel": "Resort",
+      "stars": 4,
+      "setting": "Cliffside on the Lara coast road",
+      "description": "Resort in Lara Road, Muratpaşa. Cliffside on the Lara coast road.",
+      "rating": 9.4,
+      "reviewCount": 2218,
+      "priceFrom": 16400,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "amenities": [
+        "airport-shuttle",
+        "bar",
+        "beach",
+        "family",
+        "gym",
+        "parking",
+        "pool",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-01.webp",
+      "gallery": [
+        "/img/ext-01.webp",
+        "/img/room-06.webp",
+        "/img/room-01.webp",
+        "/img/room-04.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "16-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 27,
+          "capacity": 2,
+          "pricePerNight": 16400,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "16-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 42,
+          "capacity": 2,
+          "pricePerNight": 23900,
+          "refundable": false,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "16-3",
+          "name": "Family Room",
+          "bed": "Two queen beds",
+          "sizeSqm": 48,
+          "capacity": 4,
+          "pricePerNight": 26400,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "16-4",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 61,
+          "capacity": 3,
+          "pricePerNight": 35700,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 17,
+      "slug": "rixos-downtown-antalya",
+      "name": "Rixos Downtown Antalya",
+      "city": "Antalya",
+      "cityId": "antalya",
+      "district": "Konyaaltı",
+      "neighbourhood": "Konyaaltı Beach",
+      "type": "resort",
+      "typeLabel": "Resort",
+      "stars": 4,
+      "setting": "Konyaaltı beachfront",
+      "description": "Resort in Konyaaltı Beach, Konyaaltı. Konyaaltı beachfront.",
+      "rating": 9.1,
+      "reviewCount": 2138,
+      "priceFrom": 14150,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "amenities": [
+        "bar",
+        "beach",
+        "family",
+        "parking",
+        "pool",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-04.webp",
+      "gallery": [
+        "/img/ext-04.webp",
+        "/img/room-02.webp",
+        "/img/room-05.webp",
+        "/img/room-13.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "17-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 30,
+          "capacity": 2,
+          "pricePerNight": 14150,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "17-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 41,
+          "capacity": 2,
+          "pricePerNight": 21450,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "17-3",
+          "name": "Family Room",
+          "bed": "Two queen beds",
+          "sizeSqm": 53,
+          "capacity": 4,
+          "pricePerNight": 23050,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "17-4",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 61,
+          "capacity": 3,
+          "pricePerNight": 32100,
+          "refundable": false,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 18,
+      "slug": "tuvana-hotel",
+      "name": "Tuvana Hotel",
+      "city": "Antalya",
+      "cityId": "antalya",
+      "district": "Muratpaşa",
+      "neighbourhood": "Kaleiçi",
+      "type": "boutique",
+      "typeLabel": "Boutique hotel",
+      "stars": 3,
+      "setting": "Kaleiçi old town",
+      "description": "Boutique hotel in Kaleiçi, Muratpaşa. Kaleiçi old town.",
+      "rating": 8.9,
+      "reviewCount": 780,
+      "priceFrom": 4800,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "breakfast",
+        "pet-friendly",
+        "terrace",
+        "wifi"
+      ],
+      "image": "/img/ext-13.webp",
+      "gallery": [
+        "/img/ext-13.webp",
+        "/img/room-08.webp",
+        "/img/room-06.webp",
+        "/img/room-13.webp"
+      ],
+      "rooms": [
+        {
+          "id": "18-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 30,
+          "capacity": 2,
+          "pricePerNight": 4800,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "18-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 39,
+          "capacity": 2,
+          "pricePerNight": 6300,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 19,
+      "slug": "maxx-royal-belek-golf-resort",
+      "name": "Maxx Royal Belek Golf Resort",
+      "city": "Antalya",
+      "cityId": "antalya",
+      "district": "Serik",
+      "neighbourhood": "Belek",
+      "type": "resort",
+      "typeLabel": "Resort",
+      "stars": 5,
+      "setting": "Belek beach and golf",
+      "description": "Resort in Belek, Serik. Belek beach and golf.",
+      "rating": 9.5,
+      "reviewCount": 1364,
+      "priceFrom": 30250,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "amenities": [
+        "bar",
+        "beach",
+        "breakfast",
+        "family",
+        "parking",
+        "pet-friendly",
+        "pool",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-06.webp",
+      "gallery": [
+        "/img/ext-06.webp",
+        "/img/room-12.webp",
+        "/img/room-13.webp",
+        "/img/room-02.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "19-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 27,
+          "capacity": 2,
+          "pricePerNight": 30250,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "19-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 41,
+          "capacity": 2,
+          "pricePerNight": 43600,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "19-3",
+          "name": "Family Room",
+          "bed": "Two queen beds",
+          "sizeSqm": 46,
+          "capacity": 4,
+          "pricePerNight": 50450,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "19-4",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 64,
+          "capacity": 3,
+          "pricePerNight": 67150,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 20,
+      "slug": "regnum-carya",
+      "name": "Regnum Carya",
+      "city": "Antalya",
+      "cityId": "antalya",
+      "district": "Serik",
+      "neighbourhood": "Belek",
+      "type": "resort",
+      "typeLabel": "Resort",
+      "stars": 5,
+      "setting": "Belek beach and golf",
+      "description": "Resort in Belek, Serik. Belek beach and golf.",
+      "rating": 8.8,
+      "reviewCount": 3067,
+      "priceFrom": 28550,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "amenities": [
+        "bar",
+        "beach",
+        "family",
+        "parking",
+        "pool",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-07.webp",
+      "gallery": [
+        "/img/ext-07.webp",
+        "/img/room-13.webp",
+        "/img/room-11.webp",
+        "/img/room-05.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "20-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 29,
+          "capacity": 2,
+          "pricePerNight": 28550,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "20-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 37,
+          "capacity": 2,
+          "pricePerNight": 43050,
+          "refundable": false,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "20-3",
+          "name": "Family Room",
+          "bed": "Two queen beds",
+          "sizeSqm": 55,
+          "capacity": 4,
+          "pricePerNight": 46200,
+          "refundable": false,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "20-4",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 54,
+          "capacity": 3,
+          "pricePerNight": 60400,
+          "refundable": false,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 21,
+      "slug": "titanic-mardan-palace",
+      "name": "Titanic Mardan Palace",
+      "city": "Antalya",
+      "cityId": "antalya",
+      "district": "Aksu",
+      "neighbourhood": "Kundu",
+      "type": "resort",
+      "typeLabel": "Resort",
+      "stars": 4,
+      "setting": "Kundu beachfront",
+      "description": "Resort in Kundu, Aksu. Kundu beachfront.",
+      "rating": 8.6,
+      "reviewCount": 513,
+      "priceFrom": 20900,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "amenities": [
+        "bar",
+        "beach",
+        "family",
+        "gym",
+        "parking",
+        "pet-friendly",
+        "pool",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-08.webp",
+      "gallery": [
+        "/img/ext-08.webp",
+        "/img/room-03.webp",
+        "/img/room-09.webp",
+        "/img/room-06.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "21-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 31,
+          "capacity": 2,
+          "pricePerNight": 20900,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "21-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 41,
+          "capacity": 2,
+          "pricePerNight": 29550,
+          "refundable": false,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "21-3",
+          "name": "Family Room",
+          "bed": "Two queen beds",
+          "sizeSqm": 54,
+          "capacity": 4,
+          "pricePerNight": 30950,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "21-4",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 57,
+          "capacity": 3,
+          "pricePerNight": 42750,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 22,
+      "slug": "mandarin-oriental-bodrum",
+      "name": "Mandarin Oriental Bodrum",
+      "city": "Bodrum",
+      "cityId": "bodrum",
+      "district": "Bodrum",
+      "neighbourhood": "Göltürkbükü",
+      "type": "resort",
+      "typeLabel": "Resort",
+      "stars": 5,
+      "setting": "Private bay near Göltürkbükü",
+      "description": "Resort in Göltürkbükü, Bodrum. Private bay near Göltürkbükü.",
+      "rating": 9.5,
+      "reviewCount": 2997,
+      "priceFrom": 59550,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "amenities": [
+        "bar",
+        "beach",
+        "family",
+        "parking",
+        "pet-friendly",
+        "pool",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-10.webp",
+      "gallery": [
+        "/img/ext-10.webp",
+        "/img/room-13.webp",
+        "/img/room-12.webp",
+        "/img/room-06.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "22-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 28,
+          "capacity": 2,
+          "pricePerNight": 59550,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "22-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 39,
+          "capacity": 2,
+          "pricePerNight": 86500,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "22-3",
+          "name": "Family Room",
+          "bed": "Two queen beds",
+          "sizeSqm": 55,
+          "capacity": 4,
+          "pricePerNight": 95800,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "22-4",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 54,
+          "capacity": 3,
+          "pricePerNight": 127650,
+          "refundable": false,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 23,
+      "slug": "the-bodrum-edition",
+      "name": "The Bodrum EDITION",
+      "city": "Bodrum",
+      "cityId": "bodrum",
+      "district": "Bodrum",
+      "neighbourhood": "Yalıkavak",
+      "type": "resort",
+      "typeLabel": "Resort",
+      "stars": 5,
+      "setting": "Yalıkavak hillside",
+      "description": "Resort in Yalıkavak, Bodrum. Yalıkavak hillside.",
+      "rating": 8.8,
+      "reviewCount": 1345,
+      "priceFrom": 50950,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "amenities": [
+        "bar",
+        "beach",
+        "family",
+        "parking",
+        "pool",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-03.webp",
+      "gallery": [
+        "/img/ext-03.webp",
+        "/img/room-07.webp",
+        "/img/room-08.webp",
+        "/img/room-06.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "23-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 27,
+          "capacity": 2,
+          "pricePerNight": 50950,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "23-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 36,
+          "capacity": 2,
+          "pricePerNight": 75150,
+          "refundable": false,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "23-3",
+          "name": "Family Room",
+          "bed": "Two queen beds",
+          "sizeSqm": 47,
+          "capacity": 4,
+          "pricePerNight": 85800,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "23-4",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 62,
+          "capacity": 3,
+          "pricePerNight": 111350,
+          "refundable": true,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 24,
+      "slug": "amanruya",
+      "name": "Amanruya",
+      "city": "Bodrum",
+      "cityId": "bodrum",
+      "district": "Bodrum",
+      "neighbourhood": "Göltürkbükü",
+      "type": "resort",
+      "typeLabel": "Resort",
+      "stars": 5,
+      "setting": "Pine hills above Göltürkbükü",
+      "description": "Resort in Göltürkbükü, Bodrum. Pine hills above Göltürkbükü.",
+      "rating": 9.3,
+      "reviewCount": 1287,
+      "priceFrom": 45200,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "amenities": [
+        "bar",
+        "beach",
+        "family",
+        "parking",
+        "pool",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-01.webp",
+      "gallery": [
+        "/img/ext-01.webp",
+        "/img/room-10.webp",
+        "/img/room-12.webp",
+        "/img/room-02.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "24-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 31,
+          "capacity": 2,
+          "pricePerNight": 45200,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "24-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 34,
+          "capacity": 2,
+          "pricePerNight": 65700,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "24-3",
+          "name": "Family Room",
+          "bed": "Two queen beds",
+          "sizeSqm": 54,
+          "capacity": 4,
+          "pricePerNight": 73500,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "24-4",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 52,
+          "capacity": 3,
+          "pricePerNight": 93100,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 25,
+      "slug": "caresse-a-luxury-collection-resort-and-spa",
+      "name": "Caresse, a Luxury Collection Resort & Spa",
+      "city": "Bodrum",
+      "cityId": "bodrum",
+      "district": "Bodrum",
+      "neighbourhood": "Bitez",
+      "type": "resort",
+      "typeLabel": "Resort",
+      "stars": 4,
+      "setting": "Bitez waterfront",
+      "description": "Resort in Bitez, Bodrum. Bitez waterfront.",
+      "rating": 8.6,
+      "reviewCount": 1707,
+      "priceFrom": 19250,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "amenities": [
+        "bar",
+        "beach",
+        "family",
+        "parking",
+        "pool",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-04.webp",
+      "gallery": [
+        "/img/ext-04.webp",
+        "/img/room-10.webp",
+        "/img/room-13.webp",
+        "/img/room-04.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "25-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 27,
+          "capacity": 2,
+          "pricePerNight": 19250,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "25-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 38,
+          "capacity": 2,
+          "pricePerNight": 29000,
+          "refundable": false,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "25-3",
+          "name": "Family Room",
+          "bed": "Two queen beds",
+          "sizeSqm": 54,
+          "capacity": 4,
+          "pricePerNight": 31700,
+          "refundable": false,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "25-4",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 51,
+          "capacity": 3,
+          "pricePerNight": 42000,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 26,
+      "slug": "swissotel-buyuk-efes-izmir",
+      "name": "Swissôtel Büyük Efes İzmir",
+      "city": "İzmir",
+      "cityId": "izmir",
+      "district": "Konak",
+      "neighbourhood": "Alsancak",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 4,
+      "setting": "Gardens near the Kordon",
+      "description": "City hotel in Alsancak, Konak. Gardens near the Kordon.",
+      "rating": 8.6,
+      "reviewCount": 2299,
+      "priceFrom": 13950,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "restaurant",
+        "spa",
+        "wifi"
+      ],
+      "image": "/img/ext-11.webp",
+      "gallery": [
+        "/img/ext-11.webp",
+        "/img/room-03.webp",
+        "/img/room-13.webp",
+        "/img/room-06.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "26-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 29,
+          "capacity": 2,
+          "pricePerNight": 13950,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "26-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 42,
+          "capacity": 2,
+          "pricePerNight": 17400,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "26-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 61,
+          "capacity": 3,
+          "pricePerNight": 27850,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 27,
+      "slug": "movenpick-hotel-izmir",
+      "name": "Mövenpick Hotel İzmir",
+      "city": "İzmir",
+      "cityId": "izmir",
+      "district": "Konak",
+      "neighbourhood": "Alsancak",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 3,
+      "setting": "Kordon seafront",
+      "description": "City hotel in Alsancak, Konak. Kordon seafront.",
+      "rating": 9.1,
+      "reviewCount": 1739,
+      "priceFrom": 8700,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "family",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "restaurant",
+        "wifi"
+      ],
+      "image": "/img/ext-12.webp",
+      "gallery": [
+        "/img/ext-12.webp",
+        "/img/room-03.webp",
+        "/img/room-10.webp",
+        "/img/room-05.webp"
+      ],
+      "rooms": [
+        {
+          "id": "27-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 30,
+          "capacity": 2,
+          "pricePerNight": 8700,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "27-2",
+          "name": "Deluxe Sea View Room",
+          "bed": "King bed",
+          "sizeSqm": 39,
+          "capacity": 2,
+          "pricePerNight": 12200,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "27-3",
+          "name": "Sea View Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 57,
+          "capacity": 3,
+          "pricePerNight": 18850,
+          "refundable": true,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 28,
+      "slug": "hilton-izmir",
+      "name": "Hilton İzmir",
+      "city": "İzmir",
+      "cityId": "izmir",
+      "district": "Konak",
+      "neighbourhood": "Alsancak",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 3,
+      "setting": "City centre high-rise",
+      "description": "City hotel in Alsancak, Konak. City centre high-rise.",
+      "rating": 8.9,
+      "reviewCount": 1341,
+      "priceFrom": 7950,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "airport-shuttle",
+        "bar",
+        "breakfast",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "restaurant",
+        "wifi"
+      ],
+      "image": "/img/ext-09.webp",
+      "gallery": [
+        "/img/ext-09.webp",
+        "/img/room-03.webp",
+        "/img/room-01.webp",
+        "/img/room-12.webp"
+      ],
+      "rooms": [
+        {
+          "id": "28-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 31,
+          "capacity": 2,
+          "pricePerNight": 7950,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "28-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 35,
+          "capacity": 2,
+          "pricePerNight": 9700,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "28-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 51,
+          "capacity": 3,
+          "pricePerNight": 16450,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 29,
+      "slug": "renaissance-izmir-hotel",
+      "name": "Renaissance İzmir Hotel",
+      "city": "İzmir",
+      "cityId": "izmir",
+      "district": "Konak",
+      "neighbourhood": "Alsancak",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 3,
+      "setting": "Alsancak business district",
+      "description": "City hotel in Alsancak, Konak. Alsancak business district.",
+      "rating": 8.7,
+      "reviewCount": 1090,
+      "priceFrom": 7350,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "family",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "restaurant",
+        "wifi"
+      ],
+      "image": "/img/lobby-01.webp",
+      "gallery": [
+        "/img/lobby-01.webp",
+        "/img/room-11.webp",
+        "/img/room-06.webp",
+        "/img/room-09.webp"
+      ],
+      "rooms": [
+        {
+          "id": "29-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 29,
+          "capacity": 2,
+          "pricePerNight": 7350,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "29-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 35,
+          "capacity": 2,
+          "pricePerNight": 9550,
+          "refundable": false,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "29-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 51,
+          "capacity": 3,
+          "pricePerNight": 15700,
+          "refundable": false,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 30,
+      "slug": "key-hotel",
+      "name": "Key Hotel",
+      "city": "İzmir",
+      "cityId": "izmir",
+      "district": "Konak",
+      "neighbourhood": "Konak",
+      "type": "boutique",
+      "typeLabel": "Boutique hotel",
+      "stars": 4,
+      "setting": "Converted historic bank building",
+      "description": "Boutique hotel in Konak, Konak. Converted historic bank building.",
+      "rating": 8.9,
+      "reviewCount": 1889,
+      "priceFrom": 6700,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "accessible",
+        "airport-shuttle",
+        "bar",
+        "breakfast",
+        "family",
+        "wifi"
+      ],
+      "image": "/img/lobby-02.webp",
+      "gallery": [
+        "/img/lobby-02.webp",
+        "/img/room-09.webp",
+        "/img/room-02.webp",
+        "/img/room-11.webp"
+      ],
+      "rooms": [
+        {
+          "id": "30-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 28,
+          "capacity": 2,
+          "pricePerNight": 6700,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "30-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 35,
+          "capacity": 2,
+          "pricePerNight": 8400,
+          "refundable": false,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "30-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 67,
+          "capacity": 3,
+          "pricePerNight": 14800,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 31,
+      "slug": "jw-marriott-hotel-ankara",
+      "name": "JW Marriott Hotel Ankara",
+      "city": "Ankara",
+      "cityId": "ankara",
+      "district": "Çankaya",
+      "neighbourhood": "Söğütözü",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 4,
+      "setting": "Söğütözü business district",
+      "description": "City hotel in Söğütözü, Çankaya. Söğütözü business district.",
+      "rating": 8.6,
+      "reviewCount": 2552,
+      "priceFrom": 12950,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "accessible",
+        "bar",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "pool",
+        "restaurant",
+        "wifi"
+      ],
+      "image": "/img/ext-02.webp",
+      "gallery": [
+        "/img/ext-02.webp",
+        "/img/room-06.webp",
+        "/img/room-04.webp",
+        "/img/room-12.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "31-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 31,
+          "capacity": 2,
+          "pricePerNight": 12950,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "31-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 40,
+          "capacity": 2,
+          "pricePerNight": 15750,
+          "refundable": false,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "31-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 63,
+          "capacity": 3,
+          "pricePerNight": 27000,
+          "refundable": true,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 32,
+      "slug": "swissotel-ankara",
+      "name": "Swissôtel Ankara",
+      "city": "Ankara",
+      "cityId": "ankara",
+      "district": "Çankaya",
+      "neighbourhood": "Çankaya",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 4,
+      "setting": "Embassy district",
+      "description": "City hotel in Çankaya, Çankaya. Embassy district.",
+      "rating": 8.7,
+      "reviewCount": 1477,
+      "priceFrom": 13750,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "pool",
+        "restaurant",
+        "wifi"
+      ],
+      "image": "/img/ext-11.webp",
+      "gallery": [
+        "/img/ext-11.webp",
+        "/img/room-03.webp",
+        "/img/room-09.webp",
+        "/img/room-08.webp",
+        "/img/bath-01.webp"
+      ],
+      "rooms": [
+        {
+          "id": "32-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 27,
+          "capacity": 2,
+          "pricePerNight": 13750,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "32-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 38,
+          "capacity": 2,
+          "pricePerNight": 17550,
+          "refundable": true,
+          "breakfastIncluded": false
+        },
+        {
+          "id": "32-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 53,
+          "capacity": 3,
+          "pricePerNight": 26950,
+          "refundable": false,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 33,
+      "slug": "sheraton-ankara-hotel-and-convention-center",
+      "name": "Sheraton Ankara Hotel & Convention Center",
+      "city": "Ankara",
+      "cityId": "ankara",
+      "district": "Çankaya",
+      "neighbourhood": "Kavaklıdere",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 3,
+      "setting": "Kavaklıdere",
+      "description": "City hotel in Kavaklıdere, Çankaya. Kavaklıdere.",
+      "rating": 8.5,
+      "reviewCount": 774,
+      "priceFrom": 6100,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "accessible",
+        "bar",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "pet-friendly",
+        "restaurant",
+        "wifi"
+      ],
+      "image": "/img/ext-12.webp",
+      "gallery": [
+        "/img/ext-12.webp",
+        "/img/room-05.webp",
+        "/img/room-03.webp",
+        "/img/room-10.webp"
+      ],
+      "rooms": [
+        {
+          "id": "33-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 29,
+          "capacity": 2,
+          "pricePerNight": 6100,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "33-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 37,
+          "capacity": 2,
+          "pricePerNight": 7150,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "33-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 58,
+          "capacity": 3,
+          "pricePerNight": 11950,
+          "refundable": true,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 34,
+      "slug": "ankara-hiltonsa",
+      "name": "Ankara HiltonSA",
+      "city": "Ankara",
+      "cityId": "ankara",
+      "district": "Çankaya",
+      "neighbourhood": "Kavaklıdere",
+      "type": "city",
+      "typeLabel": "City hotel",
+      "stars": 3,
+      "setting": "Kavaklıdere",
+      "description": "City hotel in Kavaklıdere, Çankaya. Kavaklıdere.",
+      "rating": 8.4,
+      "reviewCount": 870,
+      "priceFrom": 9250,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "bar",
+        "gym",
+        "meeting-rooms",
+        "parking",
+        "restaurant",
+        "terrace",
+        "wifi"
+      ],
+      "image": "/img/ext-09.webp",
+      "gallery": [
+        "/img/ext-09.webp",
+        "/img/room-13.webp",
+        "/img/room-01.webp",
+        "/img/room-10.webp"
+      ],
+      "rooms": [
+        {
+          "id": "34-1",
+          "name": "Classic Room",
+          "bed": "King bed",
+          "sizeSqm": 31,
+          "capacity": 2,
+          "pricePerNight": 9250,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "34-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 38,
+          "capacity": 2,
+          "pricePerNight": 10600,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "34-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 58,
+          "capacity": 3,
+          "pricePerNight": 17900,
+          "refundable": false,
+          "breakfastIncluded": true
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": 35,
+      "slug": "divan-cukurhan",
+      "name": "Divan Çukurhan",
+      "city": "Ankara",
+      "cityId": "ankara",
+      "district": "Altındağ",
+      "neighbourhood": "Ankara Castle",
+      "type": "historic",
+      "typeLabel": "Historic hotel",
+      "stars": 3,
+      "setting": "Restored caravanserai by the castle",
+      "description": "Historic hotel in Ankara Castle, Altındağ. Restored caravanserai by the castle.",
+      "rating": 9.1,
+      "reviewCount": 2207,
+      "priceFrom": 7550,
+      "currency": "TRY",
+      "freeCancellation": true,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "amenities": [
+        "airport-shuttle",
+        "bar",
+        "breakfast",
+        "gym",
+        "restaurant",
+        "room-service",
+        "wifi"
+      ],
+      "image": "/img/ext-13.webp",
+      "gallery": [
+        "/img/ext-13.webp",
+        "/img/room-06.webp",
+        "/img/room-01.webp",
+        "/img/room-10.webp"
+      ],
+      "rooms": [
+        {
+          "id": "35-1",
+          "name": "Classic Room",
+          "bed": "Twin beds",
+          "sizeSqm": 30,
+          "capacity": 2,
+          "pricePerNight": 7550,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "35-2",
+          "name": "Deluxe Room",
+          "bed": "King bed",
+          "sizeSqm": 39,
+          "capacity": 2,
+          "pricePerNight": 9800,
+          "refundable": true,
+          "breakfastIncluded": true
+        },
+        {
+          "id": "35-3",
+          "name": "Junior Suite",
+          "bed": "King bed and sofa bed",
+          "sizeSqm": 66,
+          "capacity": 3,
+          "pricePerNight": 15350,
+          "refundable": true,
+          "breakfastIncluded": false
+        }
+      ],
+      "demo": true
     }
   ],
   "bookings": []

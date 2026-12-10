@@ -26,12 +26,14 @@ jobs:
       - run: npm ci --prefix ui
       - run: npm ci --prefix selenium
 
-      - run: npm run test:unit
+      - name: Unit, data-integrity and seed checks
+        run: npm run test:unit
 
       - run: npm run ui:build
 
-      - name: Start local API and UI
+      - name: Start local API and UI from a clean seed
         run: |
+          npm run db:reset
           npm run dev > /tmp/hotel-dev.log 2>&1 &
           echo $! > /tmp/hotel-dev.pid
 
@@ -48,6 +50,11 @@ jobs:
 
       - name: Run API collection
         run: npm run test:api
+        env:
+          API_URL: http://127.0.0.1:3001
+
+      - name: Run API contract tests
+        run: npm run test:contract
         env:
           API_URL: http://127.0.0.1:3001
 

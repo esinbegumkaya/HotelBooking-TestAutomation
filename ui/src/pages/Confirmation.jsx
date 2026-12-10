@@ -1,58 +1,78 @@
 import React, { useEffect, useState } from 'react'
+import { CircleCheck, MapPin, CalendarDays, Users, BedDouble, Mail } from 'lucide-react'
+import { api, hashParams } from '../lib/api'
+import { formatPrice } from '../lib/booking'
 
-export default function Confirmation(){
+const longDate = iso => iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) : ''
+
+export default function Confirmation() {
   const [resId, setResId] = useState('')
-  const API = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '')
-  useEffect(()=>{
-    const params = new URLSearchParams(window.location.hash.split('?')[1])
-    const id = params.get('id')
+  const [booking, setBooking] = useState(null)
+  const [hotel, setHotel] = useState(null)
+
+  useEffect(() => {
+    const id = hashParams().get('id')
     if (!id) { setResId('N/A'); return }
-    if (!API) { setResId('API not configured'); return }
-    fetch(API + '/bookings/' + id)
-      .then(r=> { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json() })
-      .then(b=> setResId(b && b.id ? b.id : 'Not found'))
-      .catch(()=> setResId('Error'))
-  },[API])
+    api.booking(id)
+      .then(b => {
+        setResId(b && b.id ? String(b.id) : 'Not found')
+        setBooking(b)
+        if (b?.hotelId) api.hotel(b.hotelId).then(setHotel).catch(() => {})
+      })
+      .catch(err => setResId(err.message === 'API base URL not configured' ? 'API not configured' : 'Error'))
+  }, [])
 
   return (
-    <main className="confirmation-page">
-      <div style={{ textAlign: 'center' }}>
-        <div style={{ fontSize: '5rem', marginBottom: '1rem', animation: 'fadeIn 0.5s ease-in' }}>✅</div>
-        <h2 data-testid="success-message">Booking Confirmed!</h2>
-        <p style={{ color: 'var(--text-secondary)', marginTop: '0.5rem', marginBottom: '2rem', fontSize: '1.1rem' }}>
-          Your reservation has been successfully created
-        </p>
-        <div style={{ marginTop: '2rem' }}>
-          <div style={{ color: 'var(--text-secondary)', marginBottom: '0.75rem', fontSize: '0.95rem' }}>
-            Reservation ID:
-          </div>
-          <div data-testid="reservation-id" style={{ 
-            display: 'inline-block', 
-            background: 'var(--bg-gradient)', 
-            color: 'white', 
-            padding: '1rem 2.5rem', 
-            borderRadius: 'var(--border-radius-sm)', 
-            fontWeight: 600, 
-            fontSize: '1.5rem', 
-            boxShadow: 'var(--shadow-lg)',
-            letterSpacing: '0.05em'
-          }}>
-            {resId}
+    <main className="confirmation-page wrap page-pad">
+      <ol className="steps" aria-label="Booking progress">
+        <li className="done">Search</li>
+        <li className="done">Room and guest details</li>
+        <li className="current" aria-current="step">Confirmation</li>
+      </ol>
+
+      <div className="confirm-card">
+        <div className="confirm-head">
+          <CircleCheck size={44} strokeWidth={1.6} aria-hidden="true" />
+          <div>
+            <h1 data-testid="success-message">Booking Confirmed!</h1>
+            <p className="muted">
+              {booking?.email ? <>A summary would be sent to <b>{booking.email}</b> in a real system.</> : 'Your reservation has been successfully created.'}
+            </p>
           </div>
         </div>
-        <div style={{ marginTop: '3rem', paddingTop: '2rem', borderTop: '1px solid #e5e7eb' }}>
-          <button 
-            onClick={() => window.location.hash = '#/'} 
-            style={{ 
-              background: 'transparent', 
-              color: 'var(--primary-color)', 
-              border: '2px solid var(--primary-color)',
-              boxShadow: 'none',
-              maxWidth: '250px'
-            }}
-          >
-            ← Back to Home
-          </button>
+
+        <div className="ticket">
+          <div className="ticket-main">
+            {hotel && <img src={hotel.image} alt="" className="ticket-img" />}
+            <div className="ticket-body">
+              <h2>{hotel?.name || 'Your hotel'}</h2>
+              {hotel && <p className="muted"><MapPin size={14} aria-hidden="true" /> {hotel.neighbourhood}, {hotel.city}</p>}
+              {booking && (
+                <dl className="ticket-facts">
+                  <div><dt><CalendarDays size={14} aria-hidden="true" /> Check-in</dt><dd>{longDate(booking.checkin)}</dd></div>
+                  <div><dt><CalendarDays size={14} aria-hidden="true" /> Check-out</dt><dd>{longDate(booking.checkout)}</dd></div>
+                  {booking.guests && <div><dt><Users size={14} aria-hidden="true" /> Guests</dt><dd>{booking.guests}</dd></div>}
+                  {booking.roomName && <div><dt><BedDouble size={14} aria-hidden="true" /> Room</dt><dd>{booking.roomName}</dd></div>}
+                  <div><dt><Mail size={14} aria-hidden="true" /> Guest</dt><dd>{booking.firstname} {booking.lastname}</dd></div>
+                </dl>
+              )}
+            </div>
+          </div>
+          <div className="ticket-stub">
+            <span className="muted small">Reservation ID</span>
+            <strong className="res-id" data-testid="reservation-id">{resId}</strong>
+            {booking?.totalPrice != null && (
+              <>
+                <span className="muted small">Total</span>
+                <b data-testid="confirmation-total">{formatPrice(booking.totalPrice)}</b>
+              </>
+            )}
+          </div>
+        </div>
+
+        <div className="confirm-actions">
+          <a className="btn btn-primary" href={'#/manage?id=' + encodeURIComponent(booking?.id ?? '')} data-testid="manage-this-booking">Manage this booking</a>
+          <a className="btn btn-secondary" href="#/">Back to home</a>
         </div>
       </div>
     </main>

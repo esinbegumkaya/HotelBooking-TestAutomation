@@ -11,12 +11,15 @@
     "ui:build": "npm run build --prefix ui",
     "dev": "concurrently -k \"npm:api\" \"npm:ui\"",
     "start:api": "npm run api",
-    "test:ui": "npm test --prefix selenium",
+    "db:seed": "node scripts/generate-seed.js",
+    "db:reset": "node -e \"require('node:fs').copyFileSync('api/seed.json','api/db.json')\"",
+    "test:unit": "node --test tests/*.test.js && npm test --prefix ui",
     "test:api": "node scripts/run-newman.js",
-    "test:all": "npm run test:api && npm run test:ui",
-    "test:unit": "node --test tests/*.test.js",
+    "test:contract": "node --test tests/api/*.test.js",
+    "test:ui": "npm test --prefix selenium",
+    "test:all": "npm run test:api && npm run test:contract && npm run test:ui",
     "test:performance": "node scripts/performance-smoke.js",
-    "test:ci": "npm run test:unit && npm run test:api && npm run test:ui"
+    "test:ci": "npm run test:unit && npm run test:api && npm run test:contract && npm run test:ui"
   },
   "devDependencies": {
     "concurrently": "^8.2.0",

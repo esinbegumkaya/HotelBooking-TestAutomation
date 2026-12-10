@@ -1,0 +1,53 @@
+{
+  "_about": "Curated source list. Names, cities and districts refer to real places. Prices, ratings, review counts, rooms and availability are generated for demo and testing purposes by scripts/generate-seed.js and are not real offers.",
+  "cities": [
+    { "id": "istanbul",   "name": "İstanbul",  "region": "Marmara",      "image": "/img/city-istanbul-mosque.webp", "tagline": "Palaces, passages and the Bosphorus" },
+    { "id": "kapadokya",  "name": "Kapadokya", "region": "Central Anatolia", "image": "/img/city-cappadocia.webp", "tagline": "Cave rooms and sunrise balloons" },
+    { "id": "antalya",    "name": "Antalya",   "region": "Mediterranean", "image": "/img/city-antalya.webp",      "tagline": "Old harbour, long beaches" },
+    { "id": "bodrum",     "name": "Bodrum",    "region": "Aegean",        "image": "/img/city-bodrum.webp",       "tagline": "White houses and quiet bays" },
+    { "id": "izmir",      "name": "İzmir",     "region": "Aegean",        "image": "/img/city-izmir.webp",        "tagline": "Kordon walks and Aegean evenings" },
+    { "id": "ankara",     "name": "Ankara",    "region": "Central Anatolia", "image": "/img/city-ankara.webp",    "tagline": "The capital, close to everything" }
+  ],
+  "hotels": [
+    { "name": "Çırağan Palace Kempinski", "city": "istanbul", "district": "Beşiktaş", "neighbourhood": "Çırağan", "type": "palace", "tier": 5, "setting": "Bosphorus waterfront" },
+    { "name": "Pera Palace Hotel", "city": "istanbul", "district": "Beyoğlu", "neighbourhood": "Tepebaşı", "type": "historic", "tier": 4, "setting": "Historic Pera quarter" },
+    { "name": "Four Seasons Hotel Istanbul at Sultanahmet", "city": "istanbul", "district": "Fatih", "neighbourhood": "Sultanahmet", "type": "historic", "tier": 5, "setting": "Old City, steps from Hagia Sophia" },
+    { "name": "Four Seasons Hotel Istanbul at the Bosphorus", "city": "istanbul", "district": "Beşiktaş", "neighbourhood": "Yıldız", "type": "palace", "tier": 5, "setting": "Bosphorus waterfront" },
+    { "name": "Raffles Istanbul", "city": "istanbul", "district": "Beşiktaş", "neighbourhood": "Zorlu Center", "type": "city", "tier": 5, "setting": "Zincirlikuyu business district" },
+    { "name": "Shangri-La Bosphorus, Istanbul", "city": "istanbul", "district": "Beşiktaş", "neighbourhood": "Sinanpaşa", "type": "city", "tier": 5, "setting": "Bosphorus waterfront" },
+    { "name": "Swissôtel The Bosphorus Istanbul", "city": "istanbul", "district": "Beşiktaş", "neighbourhood": "Maçka", "type": "city", "tier": 4, "setting": "Hillside above the Bosphorus" },
+    { "name": "The Peninsula Istanbul", "city": "istanbul", "district": "Beyoğlu", "neighbourhood": "Karaköy", "type": "city", "tier": 5, "setting": "Karaköy waterfront" },
+    { "name": "Mandarin Oriental Bosphorus, Istanbul", "city": "istanbul", "district": "Beşiktaş", "neighbourhood": "Kuruçeşme", "type": "palace", "tier": 5, "setting": "Bosphorus waterfront" },
+    { "name": "Sumahan on the Water", "city": "istanbul", "district": "Üsküdar", "neighbourhood": "Çengelköy", "type": "boutique", "tier": 3, "setting": "Asian shore of the Bosphorus" },
+
+    { "name": "Museum Hotel", "city": "kapadokya", "district": "Nevşehir", "neighbourhood": "Uçhisar", "type": "cave", "tier": 5, "setting": "Uçhisar hillside caves" },
+    { "name": "Argos in Cappadocia", "city": "kapadokya", "district": "Nevşehir", "neighbourhood": "Uçhisar", "type": "cave", "tier": 4, "setting": "Restored Uçhisar mansions" },
+    { "name": "Sultan Cave Suites", "city": "kapadokya", "district": "Nevşehir", "neighbourhood": "Göreme", "type": "cave", "tier": 3, "setting": "Göreme terraces" },
+    { "name": "Kelebek Special Cave Hotel", "city": "kapadokya", "district": "Nevşehir", "neighbourhood": "Göreme", "type": "cave", "tier": 2, "setting": "Göreme fairy chimneys" },
+    { "name": "Kayakapı Premium Caves", "city": "kapadokya", "district": "Nevşehir", "neighbourhood": "Ürgüp", "type": "cave", "tier": 4, "setting": "Ürgüp old quarter" },
+
+    { "name": "Akra Hotel", "city": "antalya", "district": "Muratpaşa", "neighbourhood": "Lara Road", "type": "resort", "tier": 4, "setting": "Cliffside on the Lara coast road" },
+    { "name": "Rixos Downtown Antalya", "city": "antalya", "district": "Konyaaltı", "neighbourhood": "Konyaaltı Beach", "type": "resort", "tier": 4, "setting": "Konyaaltı beachfront" },
+    { "name": "Tuvana Hotel", "city": "antalya", "district": "Muratpaşa", "neighbourhood": "Kaleiçi", "type": "boutique", "tier": 2, "setting": "Kaleiçi old town" },
+    { "name": "Maxx Royal Belek Golf Resort", "city": "antalya", "district": "Serik", "neighbourhood": "Belek", "type": "resort", "tier": 5, "setting": "Belek beach and golf" },
+    { "name": "Regnum Carya", "city": "antalya", "district": "Serik", "neighbourhood": "Belek", "type": "resort", "tier": 5, "setting": "Belek beach and golf" },
+    { "name": "Titanic Mardan Palace", "city": "antalya", "district": "Aksu", "neighbourhood": "Kundu", "type": "resort", "tier": 4, "setting": "Kundu beachfront" },
+
+    { "name": "Mandarin Oriental Bodrum", "city": "bodrum", "district": "Bodrum", "neighbourhood": "Göltürkbükü", "type": "resort", "tier": 5, "setting": "Private bay near Göltürkbükü" },
+    { "name": "The Bodrum EDITION", "city": "bodrum", "district": "Bodrum", "neighbourhood": "Yalıkavak", "type": "resort", "tier": 5, "setting": "Yalıkavak hillside" },
+    { "name": "Amanruya", "city": "bodrum", "district": "Bodrum", "neighbourhood": "Göltürkbükü", "type": "resort", "tier": 5, "setting": "Pine hills above Göltürkbükü" },
+    { "name": "Caresse, a Luxury Collection Resort & Spa", "city": "bodrum", "district": "Bodrum", "neighbourhood": "Bitez", "type": "resort", "tier": 4, "setting": "Bitez waterfront" },
+
+    { "name": "Swissôtel Büyük Efes İzmir", "city": "izmir", "district": "Konak", "neighbourhood": "Alsancak", "type": "city", "tier": 4, "setting": "Gardens near the Kordon" },
+    { "name": "Mövenpick Hotel İzmir", "city": "izmir", "district": "Konak", "neighbourhood": "Alsancak", "type": "city", "tier": 3, "setting": "Kordon seafront" },
+    { "name": "Hilton İzmir", "city": "izmir", "district": "Konak", "neighbourhood": "Alsancak", "type": "city", "tier": 3, "setting": "City centre high-rise" },
+    { "name": "Renaissance İzmir Hotel", "city": "izmir", "district": "Konak", "neighbourhood": "Alsancak", "type": "city", "tier": 3, "setting": "Alsancak business district" },
+    { "name": "Key Hotel", "city": "izmir", "district": "Konak", "neighbourhood": "Konak", "type": "boutique", "tier": 3, "setting": "Converted historic bank building" },
+
+    { "name": "JW Marriott Hotel Ankara", "city": "ankara", "district": "Çankaya", "neighbourhood": "Söğütözü", "type": "city", "tier": 4, "setting": "Söğütözü business district" },
+    { "name": "Swissôtel Ankara", "city": "ankara", "district": "Çankaya", "neighbourhood": "Çankaya", "type": "city", "tier": 4, "setting": "Embassy district" },
+    { "name": "Sheraton Ankara Hotel & Convention Center", "city": "ankara", "district": "Çankaya", "neighbourhood": "Kavaklıdere", "type": "city", "tier": 3, "setting": "Kavaklıdere" },
+    { "name": "Ankara HiltonSA", "city": "ankara", "district": "Çankaya", "neighbourhood": "Kavaklıdere", "type": "city", "tier": 3, "setting": "Kavaklıdere" },
+    { "name": "Divan Çukurhan", "city": "ankara", "district": "Altındağ", "neighbourhood": "Ankara Castle", "type": "historic", "tier": 3, "setting": "Restored caravanserai by the castle" }
+  ]
+}

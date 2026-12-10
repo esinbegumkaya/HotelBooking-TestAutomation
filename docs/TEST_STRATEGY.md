@@ -10,11 +10,13 @@
 
 ## Approach
 
-1. Structural checks validate JSON fixtures and Postman collection presence.
-2. Newman runs the existing Postman collection against the selected mock API.
-3. Selenium runs each numbered scenario in a fresh Chrome instance using explicit element locators and dynamic future dates.
-4. Cross-layer tests verify actual server-side booking records, and delete their generated data.
-5. CI starts disposable local services; waits for HTTP health; then executes checks and uploads available evidence.
+1. **Data integrity:** the seed in `api/seed.json` is regenerated from `data/hotels.source.json` and checked for consistency (IDs, cities, prices, images) before anything runs.
+2. **Unit:** pure booking logic in `ui/src/lib/booking.js` (validation, nights, prices, filters, sorting) is tested without a browser.
+3. **API:** Newman runs the Postman collection; `node:test` contract tests check response shape, filtering, sorting, paging and the booking lifecycle.
+4. **Browser:** Selenium runs each numbered scenario in a fresh Chrome instance with `data-testid` locators and dynamic dates. Tests arrange data through the API where that is faster and more reliable than clicking, and assert through the API where the UI could hide a problem.
+5. **Accessibility:** axe-core audits the main pages; serious and critical WCAG 2.1 A/AA issues fail the build.
+6. **Cross-layer:** tests verify real server-side records and delete what they create.
+7. **CI:** starts disposable services from a clean seed, waits for HTTP health, runs every layer and uploads the evidence.
 
 ## Exit criteria
 
@@ -25,7 +27,9 @@
 ## Risks
 
 - JSON Server accepts certain invalid payloads by design.
-- Postman collection can mutate local `api/db.json` during testing; restore its fixture when required.
+- The Postman edge-case folder leaves bookings in `api/db.json` on purpose; run `npm run db:reset` to restore the seed.
+- The API outage test (UI-11) blocks `API_URL`; it must name the same host as the UI's `VITE_API_URL`.
+- Prices, ratings and availability are generated demo data attached to real hotel names; they are labelled as such in the UI.
 - External CI/browser versions can vary; browser failures need a reproducible run.
 - Existing mock data may contain manually created bookings.
 

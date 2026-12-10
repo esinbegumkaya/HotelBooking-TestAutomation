@@ -1,205 +1,164 @@
-
-## Live Demo
-
-🌐 [Hotel Booking Web Application](https://hotel-booking-demo-ui.onrender.com)
-
-🔗 [REST API](https://hotel-booking-api-29et.onrender.com)
-
-✅ [GitHub Actions – Automated Tests](https://github.com/esinbegumkaya/HotelBooking-TestAutomation/actions)
+# Kervan · Hotel Booking Test Automation
 
 [![API and UI automation](https://github.com/esinbegumkaya/HotelBooking-TestAutomation/actions/workflows/ci.yml/badge.svg)](https://github.com/esinbegumkaya/HotelBooking-TestAutomation/actions/workflows/ci.yml)
+![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?logo=selenium&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-API_Testing-FF6C37?logo=postman&logoColor=white) ![React](https://img.shields.io/badge/React-18-149ECA?logo=react&logoColor=white) ![axe-core](https://img.shields.io/badge/axe--core-accessibility-663399)
 
+A hotel booking web app built to be tested, and the test suite that tests it. **Kervan** lists 35 real hotels in six Turkish destinations with room types, filters, price breakdowns and a manage-booking flow. Around it sits a four-layer automation suite: unit and data-integrity checks, a Postman collection, API contract tests and 24 Selenium browser scenarios, including an axe-core accessibility audit. Everything runs in GitHub Actions.
 
-## Application Screenshots
+Originally an academic Test Automation term project; since rebuilt with a professional UI, a generated dataset and a much wider suite.
 
-### Homepage
-![Hotel Booking Homepage](docs/screenshots/homepage.png)
+🌐 [Live UI](https://hotel-booking-demo-ui.onrender.com) · 🔗 [REST API](https://hotel-booking-api-29et.onrender.com) · ✅ [GitHub Actions](https://github.com/esinbegumkaya/HotelBooking-TestAutomation/actions)
 
-### Booking Form
-![Hotel Booking Form](docs/screenshots/booking-form.png)
+> The hosted demo updates only after this version is pushed and redeployed on Render.
 
-### Hotel Search Results
-![Hotel Search Results](docs/screenshots/hotel-results.png)
+![Kervan home page](docs/screenshots/homepage.webp)
 
-### Guest Information
-![Guest Information Form](docs/screenshots/guest-information.png)
+| Search | Results with filters and sorting |
+| --- | --- |
+| ![Search](docs/screenshots/search.webp) | ![Results](docs/screenshots/hotel-results.webp) |
+| **Room choice and price summary** | **Confirmation** |
+| ![Booking](docs/screenshots/booking.webp) | ![Confirmation](docs/screenshots/booking-confirmation.webp) |
+| **Manage and cancel a booking** | **Destinations** |
+| ![Manage booking](docs/screenshots/manage-booking.webp) | ![Destinations](docs/screenshots/destinations.webp) |
 
-### Booking Confirmation
-![Successful Booking Confirmation](docs/screenshots/booking-confirmation.png)
+## Latest local run (2026-12-10)
 
-
-### Verified Results
-
-- 11/11 Selenium UI tests passed.
-- 70/70 API assertions passed in local testing.
-- GitHub Actions CI successfully completed.
-- Live booking flow verified with reservation confirmation.
-
-> This is a portfolio demonstration using a mock API.
-> Do not submit real personal or payment information.
-> Booking records may be publicly accessible.
-
-
-# Hotel Booking · API & UI Test Automation
-
-[![API and UI automation](https://github.com/esinbegumkaya/HotelBooking-TestAutomation/actions/workflows/ci.yml/badge.svg)](https://github.com/esinbegumkaya/HotelBooking-TestAutomation/actions/workflows/ci.yml)
-![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?logo=selenium&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-API_Testing-FF6C37?logo=postman&logoColor=white) ![React](https://img.shields.io/badge/React-18-149ECA?logo=react&logoColor=white)
-
-A deliberately automation-friendly hotel booking demo with a React/Vite UI, JSON Server REST API, Postman collection, and Selenium browser suite. Originally an academic Test Automation Term Project; expanded with repeatable local execution, explicit assertions, failure screenshots, a reporting runner, and GitHub Actions CI.
-
-> CI badge becomes active after the upgraded repository is pushed to GitHub and the workflow runs. These changes have not been deployed automatically to Render.
-
-## Observed local execution (2026-09-26)
-
-| Metric | Observed outcome |
+| Suite | Result |
 | --- | ---: |
-| Newman API requests | **14/14 executed** |
-| Postman assertions | **70/70 passed** |
-| Selenium browser scenarios | **11/11 passed** |
-| Failures in this local run | **0** |
+| Data integrity and config | **12 / 12** |
+| Unit (booking logic) | **16 / 16** |
+| Postman via Newman | **20 requests, 86 / 86 assertions** |
+| API contract | **11 / 11** |
+| Selenium + axe-core | **24 / 24** |
 
-These figures come from the user-provided Windows PowerShell run and generated Selenium HTML report; they are **not** a CI result, coverage percentage, or a statement about production reliability. The full per-test timings and API CRUD verification are documented in [local execution evidence](docs/test-evidence/LOCAL_TEST_RUN_2026-09-26.md). Generated machine-readable reports are available after running the suite.
+A local `npm run test:ci` run, not a CI result; details, timings and the three defects the new tests caught are in [local execution evidence](docs/test-evidence/LOCAL_TEST_RUN_2026-12-10.md). Check the Actions tab for the CI status of the pushed version.
 
-**CI status:** GitHub Actions workflow is configured, but its success must be checked on the repository's Actions tab after the updated code is pushed. The badge above reflects GitHub's live result only once this version is uploaded.
-
-## What is tested?
+## What is tested
 
 | Layer | Tools | Coverage |
 | --- | --- | --- |
-| API | Postman + Newman | HTTP methods and response checks, positive, negative and mock-backend edge cases |
-| UI | Selenium WebDriver (Chrome) | Booking journey, date and email validation, back/refresh, mobile viewport and API failure |
-| Integration | Selenium + REST fetch | Booking created through browser, verified via API and deleted during cleanup |
-| CI | GitHub Actions | Build, fixture checks, Newman and headless browser suite against local services |
+| Data | `node:test` | Seed generated from the source list and in sync; IDs, cities, prices, images and cover photos consistent |
+| Unit | `node:test` | Date validation (past, order, 30-night limit), nights across DST and leap days, prices, filters, sorting, email |
+| API | Postman + Newman | CRUD, negative and edge cases, catalogue shape, filtering, sorting, paging |
+| API contract | `node:test` + fetch | Response shape, `cityId`/`stars` filters, range queries, paging headers, full-text search, booking lifecycle with PATCH |
+| UI | Selenium WebDriver (Chrome) | Booking journey, validation, filters and sorting, price maths, party size vs room capacity, manage and cancel, empty states, mobile, API outage |
+| Accessibility | axe-core in Selenium | Home, results, booking and manage pages; serious or critical WCAG 2.1 A/AA issues fail the run |
+| Integration | Selenium + REST | Data arranged through the API, acted on in the browser, verified and cleaned up through the API |
+| CI | GitHub Actions | Clean seed, build, every suite, reports and failure screenshots uploaded |
+
+The full matrix with preconditions and expected results is in [`docs/TEST_CASES.md`](docs/TEST_CASES.md); the approach and risks are in [`docs/TEST_STRATEGY.md`](docs/TEST_STRATEGY.md).
+
+## The data
+
+`data/hotels.source.json` lists 35 real hotels (name, city, district, neighbourhood, type). `scripts/generate-seed.js` turns it into `api/seed.json` with a seeded random generator: room types, nightly rates in TRY, ratings, review counts and amenities. The output is identical on every run, so tests can depend on it, and a unit test fails if the seed drifts from the source.
+
+**Prices, ratings and availability are generated demo data, not real offers.** The UI says so on the results and booking pages and in the footer, and never asks for payment details.
+
+```bash
+npm run db:seed    # regenerate api/seed.json and api/db.json from the source list
+npm run db:reset   # copy the pristine seed over api/db.json (after tests or manual bookings)
+```
 
 ## Architecture
 
 ```mermaid
 flowchart LR
+  SRC[data/hotels.source.json] --> GEN[generate-seed.js] --> SEED[(api/seed.json)]
+  SEED -- db:reset --> DB[(api/db.json)]
   T[Postman / Newman] --> API[JSON Server :3001]
-  S[Selenium / Chrome] --> UI[React + Vite :5173]
+  C[Contract tests] --> API
+  S[Selenium + axe-core / Chrome] --> UI[React + Vite :5173]
   UI --> API
-  API --> DB[(api/db.json)]
-  CI[GitHub Actions] --> T
-  CI --> S
+  API --> DB
+  CI[GitHub Actions] --> T & C & S
 ```
 
 ## Getting started
 
-Requirements: **Node.js 20+**, npm, Chrome/Chromium. For ZIP downloads, extract the ZIP and open a terminal in the root folder containing `package.json`.
+Requirements: **Node.js 20+**, npm, Chrome/Chromium.
 
 ```bash
 npm install
 npm ci --prefix api
 npm ci --prefix ui
 npm ci --prefix selenium
+cp ui/.env.example ui/.env      # VITE_API_URL=http://localhost:3001
+npm run db:reset
+npm run dev                     # API on :3001, UI on :5173
 ```
 
-Set the local frontend API URL (copy `ui/.env.example` to `ui/.env` if the latter does not exist):
-
-```env
-VITE_API_URL=http://localhost:3001
-```
-
-Start both servers together:
+Open http://localhost:5173 and keep the terminal open. Run tests from a **second terminal**:
 
 ```bash
-npm run dev
+npm run test:unit         # data integrity, seed check and unit tests (no server needed)
+npm run test:api          # Postman collection via Newman
+npm run test:contract     # API contract tests
+npm run test:ui           # 24 Selenium scenarios with HTML/JSON/JUnit reports
+npm run test:all          # Newman, contract and Selenium
+npm run test:ci           # everything, in CI order
+npm run test:performance  # 20 sequential local API requests, p50/p95
 ```
 
-Open http://localhost:5173. The REST API runs at http://localhost:3001 and exposes `/hotels` and `/bookings`. Keep this terminal open while running tests in a **second terminal**.
-
-### Test commands
-
-```bash
-npm run test:unit         # Fixture and collection structural checks
-npm run test:api          # Postman collection via Newman; local API by default
-npm run test:ui           # All numbered Selenium tests, with report generation
-npm run test:all          # Newman followed by Selenium
-npm run test:performance  # 20 sequential LOCAL API smoke requests only
-```
-
-PowerShell environment override example:
+Environment overrides (PowerShell shown; use `export` on macOS/Linux):
 
 ```powershell
 $env:BASE_URL="http://localhost:5173"
-$env:API_URL="http://localhost:3001"
+$env:API_URL="http://localhost:3001"   # must name the same host as VITE_API_URL
+$env:HEADLESS="0"                       # watch the browser
 npm run test:ui
 ```
 
-To run tests against another environment, change the variables explicitly. **Do not run write/delete integration cases against a shared public deployment**: they create and delete bookings. For the headed browser, set `HEADLESS=0` (PowerShell: `$env:HEADLESS="0"`).
+If your Chrome and ChromeDriver are installed separately, `CHROME_BIN`, `CHROMEDRIVER_PATH` and `CHROMEDRIVER_ARGS` point the suite at them. **Do not run write or delete tests against a shared public deployment.**
 
 ### Test artifacts
 
-The Selenium runner writes `selenium/artifacts/report.html`, `results.json`, and `junit.xml`. On failure it also saves a screenshot under `selenium/artifacts/screenshots/`. Newman exports `artifacts/postman-junit.xml`. CI uploads available reports and screenshots as workflow artifacts. These generated files are gitignored.
-
-## Scenario matrix
-
-| ID | Type | Expected outcome |
-| --- | --- | --- |
-| 01 | Positive | Booking succeeds; reservation ID returned; test booking removed |
-| 02 | Negative | Reversed dates show a validation error |
-| 03 | Boundary | Same-day dates are rejected by the UI (mock API may accept them) |
-| 04 | State | Back navigation returns to the search page with reset inputs |
-| 05 | State | Refresh on results loads hotels again |
-| 06 | Negative | Empty guest fields show validation feedback |
-| 07 | Negative | Invalid email shows validation feedback |
-| 08 | Integration | UI booking is verified by GET `/bookings/{id}` and deleted |
-| 09 | Integration | Two successive bookings receive distinct IDs and are deleted |
-| 10 | Responsive | Hotel search remains accessible at mobile viewport width |
-| 11 | Resilience | A blocked hotel API request displays a user-facing error |
-
-The Postman collection has separate positive, negative, edge, and supplementary endpoint groups. Review [`docs/TEST_STRATEGY.md`](docs/TEST_STRATEGY.md) and [`docs/TEST_CASES.md`](docs/TEST_CASES.md) for assumptions and traceability.
+The Selenium runner writes `selenium/artifacts/report.html`, `results.json` and `junit.xml`, plus a screenshot for each failure. Newman writes `artifacts/postman-junit.xml`. CI uploads all of them. Generated files are gitignored.
 
 ## REST endpoints
 
-| Method | Resource |
-| --- | --- |
-| GET | `/hotels` |
-| GET / POST | `/bookings` |
-| GET / PUT / DELETE | `/bookings/{id}` |
+| Method | Resource | Notes |
+| --- | --- | --- |
+| GET | `/hotels` | Supports `cityId`, `stars`, `priceFrom_lte`, `_sort`, `_order`, `_page`, `_limit`, `q` |
+| GET | `/hotels/{id}` | Includes rooms and gallery |
+| GET | `/cities` | Destinations with hotel counts |
+| GET / POST | `/bookings` | |
+| GET / PUT / PATCH / DELETE | `/bookings/{id}` | |
 
-`json-server` is intentionally a **mock**, not a production booking backend. It does not enforce all business rules. The UI rejects same-day/reversed dates, whereas direct API requests can demonstrate permissive edge behavior. Test data in the mock database may be changed by API tests; CI uses its own disposable checkout.
+`json-server` is a **mock**, not a booking backend: it does not enforce business rules. The UI rejects past, reversed, same-day and over-30-night stays; the API accepts them, and contract test C-11 pins that behaviour on purpose.
 
-## Postman
+## Design
 
-- Import `postman/Booking API Test Collection.postman_collection.json`.
-- Import `postman/HotelBooking.postman_environment.json`.
-- Set `baseUrl` to `http://localhost:3001` for local runs, or use the root `npm run test:api` script to override it automatically for Newman.
-- Collection and environment are stored as exportable JSON; credentials are not required.
-
-## Deployment
-
-Previously published demo endpoints:
-
-- [UI on Render](https://hotel-booking-ui-czp6.onrender.com)
-- [API on Render](https://hotel-booking-api-29et.onrender.com)
-
-`render.yaml` contains the two-service configuration. A new release requires pushing the changes and deploying them; this ZIP itself does not update existing hosted services. Local tests are the default to avoid modifying shared demo data.
+The UI was redesigned from scratch: a caravanserai-arch brand mark that also frames the destination photos, İznik teal with saffron accents, Newsreader for headings and Figtree for the interface (both self-hosted), Lucide line icons instead of emoji, and layouts that hold up from 390 px phones to wide desktops. Every interactive element keeps a stable `data-testid`, so the visual redesign did not break a single existing test.
 
 ## Project layout
 
 ```text
-api/                 Mock API, initial JSON fixture
-ui/                  React pages and Vite configuration
-postman/             API collection and environment export
-selenium/tests/      Numbered browser scenarios and shared helpers
-selenium/run-tests.js Suite runner, JUnit/HTML/JSON reporting
-scripts/             Newman integration and local performance smoke
-.github/workflows/ci.yml  Automated checks
-docs/                Test strategy, case matrix and dated execution evidence
+data/                    Curated source list of hotels and cities
+scripts/                 Seed generator, Newman runner, performance smoke
+api/                     JSON Server mock, seed.json and working db.json
+ui/src/lib/              Pure booking logic (unit tested) and API client
+ui/src/pages/            Home, Search, Results, Booking, Confirmation, Manage
+ui/public/img/           Photography (WebP)
+ui/tests/                Unit tests
+tests/                   Data-integrity and config checks
+tests/api/               API contract tests
+postman/                 Collection and environment
+selenium/tests/          24 numbered browser scenarios and shared helpers
+.github/workflows/ci.yml Automated checks
+docs/                    Test strategy, case matrix, dated evidence, screenshots
 ```
 
-## Quality notes and limitations
+## Limitations
 
-- Failure screenshots are captured automatically, but they are not a substitute for diagnosing server logs.
-- Selenium tests use the browser installed on the executing machine; CI uses its hosted Chrome installation.
-- The performance smoke performs only **20 sequential local requests**, not a load/capacity benchmark.
-- Existing transitive dependency audit findings should be reviewed separately; forcing major-version upgrades without verification is not advised.
-- UI screenshots/GIFs should be captured from a running instance before adding them as evidence; no fabricated execution results are included.
-- No authentication, payments, or production-grade persistence is implemented.
+- No authentication, payments or production-grade persistence; the manage page checks reservation ID plus email only.
+- The Postman edge-case folder leaves bookings behind by design; reset the database afterwards.
+- The performance smoke is 20 sequential local requests, not a load test.
+- Browser versions vary between machines; a failure needs a reproducible run and its screenshot.
+
+## Credits
+
+Photography from [Unsplash](https://unsplash.com), used under the Unsplash License. Hotel names and locations refer to real places for realism; all commercial data is generated.
 
 ## Author
 
-**Esin Begüm Kaya** · B.Sc. Computer Engineering · Minor in Management Engineering
-
-[GitHub](https://github.com/esinbegumkaya)
+**Esin Begüm Kaya** · B.Sc. Computer Engineering · Minor in Management Engineering · [GitHub](https://github.com/esinbegumkaya)
