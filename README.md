@@ -1,9 +1,9 @@
-# Kervan · Hotel Booking Test Automation
+# Roomly · Hotel Booking Test Automation
 
 [![API and UI automation](https://github.com/esinbegumkaya/HotelBooking-TestAutomation/actions/workflows/ci.yml/badge.svg)](https://github.com/esinbegumkaya/HotelBooking-TestAutomation/actions/workflows/ci.yml)
 ![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?logo=selenium&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-API_Testing-FF6C37?logo=postman&logoColor=white) ![React](https://img.shields.io/badge/React-18-149ECA?logo=react&logoColor=white) ![axe-core](https://img.shields.io/badge/axe--core-accessibility-663399)
 
-A hotel booking web app built to be tested, and the test suite that tests it. **Kervan** lists 35 real hotels in six Turkish destinations with room types, filters, price breakdowns and a manage-booking flow. Around it sits a four-layer automation suite: unit and data-integrity checks, a Postman collection, API contract tests and 24 Selenium browser scenarios, including an axe-core accessibility audit. Everything runs in GitHub Actions.
+A hotel booking web app built to be tested, and the test suite that tests it. **Roomly** lists 35 real hotels in six Turkish destinations with room types, filters, price breakdowns and a manage-booking flow. Around it sits a four-layer automation suite: unit and data-integrity checks, a Postman collection, API contract tests and 24 Selenium browser scenarios, including an axe-core accessibility audit. Everything runs in GitHub Actions.
 
 Originally an academic Test Automation term project; since rebuilt with a professional UI, a generated dataset and a much wider suite.
 
@@ -11,7 +11,7 @@ Originally an academic Test Automation term project; since rebuilt with a profes
 
 > The hosted demo updates only after this version is pushed and redeployed on Render.
 
-![Kervan home page](docs/screenshots/homepage.webp)
+![Roomly home page](docs/screenshots/homepage.webp)
 
 | Search | Results with filters and sorting |
 | --- | --- |

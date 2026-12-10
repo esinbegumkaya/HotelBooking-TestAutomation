@@ -30,7 +30,7 @@ export default function App() {
 
   const route = routeOf(hash)
   useEffect(() => {
-    document.title = `${TITLES[route]} · Kervan`
+    document.title = `${TITLES[route]} · Roomly`
     window.scrollTo(0, 0)
   }, [route])
 
@@ -40,9 +40,9 @@ export default function App() {
       <a className="skip-link" href="#content">Skip to content</a>
       <header className="site-header">
         <div className="wrap header-inner">
-          <a className="brand" href="#/" aria-label="Kervan home">
+          <a className="brand" href="#/" aria-label="Roomly home">
             <Logo />
-            <span>Kervan</span>
+            <span>Roomly</span>
           </a>
           <nav aria-label="Main">
             <a href="#/" aria-current={route === 'home' ? 'page' : undefined}>Destinations</a>
@@ -56,7 +56,7 @@ export default function App() {
       </div>
       <footer className="site-footer">
         <div className="wrap footer-inner">
-          <div className="brand small"><Logo size={22} /><span>Kervan</span></div>
+          <div className="brand small"><Logo size={22} /><span>Roomly</span></div>
           <p>
             A portfolio demo built for test automation. Hotel names and locations are real; prices, ratings and
             availability are generated and are not real offers. Please do not enter real personal information.
